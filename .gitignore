@@ -1,0 +1,12 @@
+```bash
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info
+venv/
+.env/
+.DS_Store
+
+# Streamlit
+.streamlit/
